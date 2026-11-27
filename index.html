@@ -445,7 +445,7 @@
   </div>
 </div>
 
-<div class="results-bar container" id="resultsBar"></div>
+<div class="results-bar container" id="resultsBar" aria-live="polite"></div>
 
 <main>
   <div class="container">
@@ -457,7 +457,12 @@
   </div>
 </main>
 
-<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button
+  class="back-top"
+  id="backTop"
+  aria-label="Back to top"
+  onclick="window.scrollTo({top:0,behavior:'smooth'})"
+></button>
 
 <script>
 const DATA = {
