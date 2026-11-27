@@ -1059,6 +1059,7 @@ function filterRender() {
 
     cards.forEach(card => {
       const matches = !searchQuery ||
+        cat.toLowerCase().includes(searchQuery) ||
         card.getAttribute("data-name").includes(searchQuery) ||
         card.getAttribute("data-desc").includes(searchQuery) ||
         card.getAttribute("data-url").includes(searchQuery);
